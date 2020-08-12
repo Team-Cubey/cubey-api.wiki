@@ -1,1 +1,1 @@
-Welcome to the cubey-api wiki!
+Welcome to the cubey-api wiki! The API is completely free to use, so go wild. Just keep the usage down, please?
